@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-registry-wiki-maintenance
-description: Maintain SigmaOS-theme-registry-Wiki (sigmaos): Wiki documentation repository for SigmaOS-theme-registry
+description: "Maintain SigmaOS-theme-registry-Wiki (sigmaos): Wiki documentation repository for SigmaOS-theme-registry"
 ---
 
 # SigmaOS-theme-registry-Wiki Maintenance & Parity Skill
