@@ -43,8 +43,8 @@ The validator enforces what the SigmaOS theme installer enforces, plus a few thi
 
 ## Architecture
 
-- `packages/schema` — Zod schemas and constants: `RegistryEntry`, `Overrides`, `CatalogTheme`/`Catalog`, `ValidationReport`
-- `packages/validator` — `validateTheme` (errors block, warnings publish), `installedFiles`, `deriveSlug`/`assignSlug`, palette parsing and hue bucketing, repo inspection, `GithubClient`
+- `SigmaOS-theme-registry/packages/schema` — Zod schemas and constants: `RegistryEntry`, `Overrides`, `CatalogTheme`/`Catalog`, `ValidationReport`
+- `SigmaOS-theme-registry/packages/validator` — `validateTheme` (errors block, warnings publish), `installedFiles`, `deriveSlug`/`assignSlug`, palette parsing and hue bucketing, repo inspection, `GithubClient`
 - `scripts/` — `validate.ts`, `submit.ts`, `build-catalog.ts`, `upload.ts`, `lib.ts`
 - `themes/*.json` entries, each pinned to its GitHub `repo_id`
 - `overrides/featured.json` + `hidden.json` (curator-only)
