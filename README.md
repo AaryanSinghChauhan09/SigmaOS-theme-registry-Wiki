@@ -43,4 +43,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-theme-registry](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry) — declared dependency
+- [SigmaOS-theme-registry](https://github.com/AaryanSinghChauhan09/SigmaOS-theme-registry) — Theme registry & index
